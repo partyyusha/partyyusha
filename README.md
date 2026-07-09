@@ -20,6 +20,17 @@ Here are some ideas to get you started:
   </a>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff9bce&center=true&vCenter=true&width=580&height=44&lines=I%20just%20try%20to%20get%20better%20everyday%20%3A);404%3A%20Comfort%20Zone%20Not%20Found" alt="Typing headlines" />
+</p>
+
+###  About Me
+
+CS Student • DSA • Web Dev • AI Explorer
+
+ &nbsp;I'm currently learning **react, nodejs, brushing up java**  
+ &nbsp;Pronouns: **she/her**
+
 ### 🛠️ Tech Stack
 
 <p align="left">
